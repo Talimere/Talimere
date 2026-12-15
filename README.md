@@ -15,6 +15,7 @@ I'm a senior software consultant, full-stack, with various experience in differe
 
 ## 💻 Projects
 - [Kotlin Starter - A Spring Boot starter for Kotlin](https://github.com/Talimere/kotlin-starter)
+- [OBS ATEM Plugin - An OBS Plugin for automating Blackmagic ATEM switchers](https://github.com/Talimere/obs-atem-plugin)
 
 ## 🔗 Connect with me
 - 💼 [LinkedIn – /in/html](https://www.linkedin.com/in/html)
