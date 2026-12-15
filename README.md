@@ -3,10 +3,10 @@
 Hi, I’m Kai Håvard Talimere *Magician* Langhaug, but most people just call me **Kai HTML**.  
 Yes, that’s really my name, and yes, I write actual HTML too. 😄
 
-I'm a senior software consultant, full-stack with a primary focus on back-end development.
+I'm a senior software consultant, full-stack, with various experience in different domains.
 
 ## 🛠️ Tech Stack
-- Kotlin, Java, .Net/C#, JavaScript/TypeScript
+- Kotlin, Java, .Net/C#, C/C++, JavaScript/TypeScript
 - React, Tailwind, Tanstack Query, ShadCN
 - Spring Boot, ASP.NET, REST APIs
 - PostgreSQL, MongoDB, MySQL, MsSQL
